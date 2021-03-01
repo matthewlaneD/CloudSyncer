@@ -1,0 +1,6 @@
+dist/
+cloudsyncer.egg-info/
+AGENTS.md
+__pycache__/
+.DS_Store
+*.log
