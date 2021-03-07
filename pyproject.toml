@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cloudsyncer"
+version = "0.1.0"
+description = "Tiny CLI helper for describing local folder sync plans."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [
+    { name = "Matt Lane" }
+]
+dependencies = []
+
+[project.scripts]
+cloudsyncer = "cloudsyncer.cli:main"
+

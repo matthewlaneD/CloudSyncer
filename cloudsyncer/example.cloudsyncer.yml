@@ -1,0 +1,9 @@
+profiles:
+  - name: notes
+    source: /Users/example/Documents/notes
+    target: /Users/example/Dropbox/notes
+    include:
+      - "*.md"
+    exclude:
+      - ".DS_Store"
+
