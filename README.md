@@ -22,3 +22,13 @@ The eventual goal is:
 - a `cloudsyncer` CLI with `plan` and `apply` commands
 - a simple dry-run mode that only prints what would be copied or removed
 
+## Rough usage sketch
+
+Once everything settles a bit, the day to day usage should look roughly like this:
+
+```bash
+cloudsyncer plan --config cloudsyncer.yml
+```
+
+Nothing is modified on disk. The command only prints which folders and patterns are part of each profile so that it is easy to double-check the setup.
+
