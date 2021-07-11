@@ -6,15 +6,6 @@ from .config import SyncProfile
 from .matcher import filter_included
 
 
-@dataclass
-class PlannedAction:
-    profile: str
-    kind: str
-    source: Path
-    target: Path
-    reason: str
-
-
 def build_plan(profiles: Iterable[SyncProfile]) -> List[PlannedAction]:
     actions: List[PlannedAction] = []
     for profile in profiles:
