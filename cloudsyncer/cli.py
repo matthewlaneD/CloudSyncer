@@ -3,6 +3,7 @@ import argparse
 from .config import load_config
 from .planner import build_plan
 from .render import render_plan
+from .settings import current_settings
 
 
 def main(argv=None) -> int:
@@ -22,7 +23,16 @@ def main(argv=None) -> int:
         help="Sub-command to run. Only 'plan' is implemented for now.",
     )
 
+    parser.add_argument(
+        "-v",
+        "--verbose",
+        action="store_true",
+        help="Print a little extra detail while planning.",
+    )
+
     args = parser.parse_args(argv)
+
+    _settings = current_settings()
 
     config = load_config(args.config_path)
     plan = build_plan(config)
@@ -33,4 +43,3 @@ def main(argv=None) -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-
